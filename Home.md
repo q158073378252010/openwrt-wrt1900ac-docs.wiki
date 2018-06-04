@@ -1,1 +1,1 @@
-Welcome to the openwrt-wrt1900ac-docs wiki!
+Welcome to the openwrt-docs wiki!
